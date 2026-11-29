@@ -1,13 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-11-28",
-  "windowStart": "2026-10-29",
+  "checked": "2026-11-29",
+  "windowStart": "2026-10-30",
   "events": [
-    {
-      "date": "2026-11-28",
-      "title": "【ライブ】11/28(土)『VS横アリ 其の二』＠豊洲PIT",
-      "url": "https://appare-official.jp/contents/1116260"
-    },
     {
       "date": "2026-11-29",
       "title": "2026/11/29(日)『第１１回あつぎミュージックフェスティバル』出演決定！",
@@ -47,9 +42,19 @@ window.APPARE_UPDATES = {
       "date": "2026-12-28",
       "title": "2026/12/28(月)『SPARK 2026 年末SPECIAL』出演決定！",
       "url": "https://appare-official.jp/contents/1123509"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "2026/12/29(火)『PLAYYTE Premium Party vol.2』",
+      "url": "https://appare-official.jp/contents/1119227"
     }
   ],
   "announcements": [
+    {
+      "date": "2026-11-28",
+      "title": "【お知らせ】Appare! × TACO BELL「Appare! やったれ！Burrito!」コラボ決定！",
+      "url": "https://appare-official.jp/contents/1132790"
+    },
     {
       "date": "2026-11-26",
       "title": "[重要]システムメンテナンスのお知らせ",
@@ -62,6 +67,15 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-11-28",
+      "member": "suzu",
+      "name": "藍井すず",
+      "url": "https://appare-official.jp/member/contents/1132916",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-11-27",
       "member": "yume",
