@@ -1,13 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-11-29",
-  "windowStart": "2026-10-30",
+  "checked": "2026-11-30",
+  "windowStart": "2026-10-31",
   "events": [
-    {
-      "date": "2026-11-29",
-      "title": "2026/11/29(日)『第１１回あつぎミュージックフェスティバル』出演決定！",
-      "url": "https://appare-official.jp/contents/1110299"
-    },
     {
       "date": "2026-12-05",
       "title": "2026/12/5(土)『ハチャメチャアッパライナ』出演決定！",
@@ -47,6 +42,11 @@ window.APPARE_UPDATES = {
       "date": "2026-12-29",
       "title": "2026/12/29(火)『PLAYYTE Premium Party vol.2』",
       "url": "https://appare-official.jp/contents/1119227"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "【ライブ】12/29(火)『Appare!年末大感謝祭 無銭ライブ！ 2026』",
+      "url": "https://appare-official.jp/contents/1129614"
     }
   ],
   "announcements": [
@@ -67,6 +67,24 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-11-29",
+      "member": "amu",
+      "name": "北野あむ",
+      "url": "https://appare-official.jp/member/contents/1133092",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
+    {
+      "date": "2026-11-29",
+      "member": "natsu",
+      "name": "森川なつ",
+      "url": "https://appare-official.jp/member/contents/1133074",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-11-28",
       "member": "suzu",
@@ -333,15 +351,6 @@ window.APPARE_UPDATES = {
       "member": "suzu",
       "name": "藍井すず",
       "url": "https://appare-official.jp/member/contents/1124130",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-10-30",
-      "member": "mei",
-      "name": "藤宮めい",
-      "url": "https://appare-official.jp/member/contents/1123511",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
