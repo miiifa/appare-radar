@@ -1,7 +1,7 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-11-30",
-  "windowStart": "2026-10-31",
+  "checked": "2026-12-01",
+  "windowStart": "2026-11-01",
   "events": [
     {
       "date": "2026-12-05",
@@ -12,6 +12,11 @@ window.APPARE_UPDATES = {
       "date": "2026-12-06",
       "title": "2026/12/6(日)『藍井すず生誕祭2026 BIGLOVE！BIGLOVE！BIGLOVE！』",
       "url": "https://appare-official.jp/contents/1125490"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "12/13(日)『＋横アリ』＠KABUKICHO TOWER STAGE",
+      "url": "https://appare-official.jp/contents/1133917"
     },
     {
       "date": "2026-12-16",
@@ -42,11 +47,6 @@ window.APPARE_UPDATES = {
       "date": "2026-12-29",
       "title": "2026/12/29(火)『PLAYYTE Premium Party vol.2』",
       "url": "https://appare-official.jp/contents/1119227"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "【ライブ】12/29(火)『Appare!年末大感謝祭 無銭ライブ！ 2026』",
-      "url": "https://appare-official.jp/contents/1129614"
     }
   ],
   "announcements": [
@@ -67,6 +67,24 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-01",
+      "member": "ami",
+      "name": "橋本あみ",
+      "url": "https://appare-official.jp/member/contents/1133903",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
+    {
+      "date": "2026-11-30",
+      "member": "rei",
+      "name": "朝比奈れい",
+      "url": "https://appare-official.jp/member/contents/1133385",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-11-29",
       "member": "amu",
@@ -342,15 +360,6 @@ window.APPARE_UPDATES = {
       "member": "natsu",
       "name": "森川なつ",
       "url": "https://appare-official.jp/member/contents/1124291",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-10-31",
-      "member": "suzu",
-      "name": "藍井すず",
-      "url": "https://appare-official.jp/member/contents/1124130",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
