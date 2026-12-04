@@ -15,6 +15,11 @@ window.APPARE_UPDATES = {
     },
     {
       "date": "2026-12-13",
+      "title": "12/19(土)『＋横アリ』＠横浜ビブレ niigo広場",
+      "url": "https://appare-official.jp/contents/1134611"
+    },
+    {
+      "date": "2026-12-13",
       "title": "12/13(日)『＋横アリ』＠KABUKICHO TOWER STAGE",
       "url": "https://appare-official.jp/contents/1133917"
     },
@@ -42,11 +47,6 @@ window.APPARE_UPDATES = {
       "date": "2026-12-28",
       "title": "2026/12/28(月)『SPARK 2026 年末SPECIAL』出演決定！",
       "url": "https://appare-official.jp/contents/1123509"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "2026/12/29(火)『PLAYYTE Premium Party vol.2』",
-      "url": "https://appare-official.jp/contents/1119227"
     }
   ],
   "announcements": [
