@@ -1,7 +1,7 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-04",
-  "windowStart": "2026-11-04",
+  "checked": "2026-12-05",
+  "windowStart": "2026-11-05",
   "events": [
     {
       "date": "2026-12-05",
@@ -67,6 +67,15 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-04",
+      "member": "rea",
+      "name": "七瀬れあ",
+      "url": "https://appare-official.jp/member/contents/1134991",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-04",
       "member": "mei",
