@@ -36,7 +36,8 @@ window.APPARE_UPDATES = {
     {
       "date": "2026-12-24",
       "title": "2026/12/24(木)・25(金)『Appare! CHRISTMAS 2026』開催決定！",
-      "url": "https://appare-official.jp/contents/1128983"
+      "url": "https://appare-official.jp/contents/1128983",
+      "endDate": "2026-12-25"
     },
     {
       "date": "2026-12-27",
