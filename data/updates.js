@@ -1,13 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-05",
-  "windowStart": "2026-11-05",
+  "checked": "2026-12-06",
+  "windowStart": "2026-11-06",
   "events": [
-    {
-      "date": "2026-12-05",
-      "title": "2026/12/5(土)『ハチャメチャアッパライナ』出演決定！",
-      "url": "https://appare-official.jp/contents/1124339"
-    },
     {
       "date": "2026-12-06",
       "title": "2026/12/6(日)『藍井すず生誕祭2026 BIGLOVE！BIGLOVE！BIGLOVE！』",
@@ -15,13 +10,13 @@ window.APPARE_UPDATES = {
     },
     {
       "date": "2026-12-13",
-      "title": "12/19(土)『＋横アリ』＠横浜ビブレ niigo広場",
-      "url": "https://appare-official.jp/contents/1134611"
+      "title": "12/13(日)『＋横アリ』＠KABUKICHO TOWER STAGE",
+      "url": "https://appare-official.jp/contents/1133917"
     },
     {
       "date": "2026-12-13",
-      "title": "12/13(日)『＋横アリ』＠KABUKICHO TOWER STAGE",
-      "url": "https://appare-official.jp/contents/1133917"
+      "title": "12/19(土)『＋横アリ』＠横浜ビブレ niigo広場",
+      "url": "https://appare-official.jp/contents/1134611"
     },
     {
       "date": "2026-12-16",
@@ -47,6 +42,11 @@ window.APPARE_UPDATES = {
       "date": "2026-12-28",
       "title": "2026/12/28(月)『SPARK 2026 年末SPECIAL』出演決定！",
       "url": "https://appare-official.jp/contents/1123509"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "2026/12/29(火)『PLAYYTE Premium Party vol.2』",
+      "url": "https://appare-official.jp/contents/1119227"
     }
   ],
   "announcements": [
@@ -67,6 +67,15 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-05",
+      "member": "suzu",
+      "name": "藍井すず",
+      "url": "https://appare-official.jp/member/contents/1135112",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-04",
       "member": "rea",
@@ -324,15 +333,6 @@ window.APPARE_UPDATES = {
       "member": "suzu",
       "name": "藍井すず",
       "url": "https://appare-official.jp/member/contents/1125983",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-11-05",
-      "member": "mei",
-      "name": "藤宮めい",
-      "url": "https://appare-official.jp/member/contents/1125489",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
