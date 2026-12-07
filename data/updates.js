@@ -1,13 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-06",
-  "windowStart": "2026-11-06",
+  "checked": "2026-12-07",
+  "windowStart": "2026-11-07",
   "events": [
-    {
-      "date": "2026-12-06",
-      "title": "2026/12/6(日)『藍井すず生誕祭2026 BIGLOVE！BIGLOVE！BIGLOVE！』",
-      "url": "https://appare-official.jp/contents/1125490"
-    },
     {
       "date": "2026-12-13",
       "title": "12/13(日)『＋横アリ』＠KABUKICHO TOWER STAGE",
@@ -47,6 +42,11 @@ window.APPARE_UPDATES = {
       "date": "2026-12-29",
       "title": "2026/12/29(火)『PLAYYTE Premium Party vol.2』",
       "url": "https://appare-official.jp/contents/1119227"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "【ライブ】12/29(火)『Appare!年末大感謝祭 無銭ライブ！ 2026』",
+      "url": "https://appare-official.jp/contents/1129614"
     }
   ],
   "announcements": [
@@ -59,14 +59,36 @@ window.APPARE_UPDATES = {
       "date": "2026-11-26",
       "title": "[重要]システムメンテナンスのお知らせ",
       "url": "https://appare-official.jp/contents/1131242"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "横浜アリーナワンマンライブ『Appare!やったれ！横浜アリーナ〜みんなで作る！横浜アリーナ〜』",
-      "url": "https://appare-official.jp/contents/1125495"
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-06",
+      "member": "risa",
+      "name": "坂本りさ",
+      "url": "https://appare-official.jp/member/contents/1135306",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
+    {
+      "date": "2026-12-06",
+      "member": "natsu",
+      "name": "森川なつ",
+      "url": "https://appare-official.jp/member/contents/1135301",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
+    {
+      "date": "2026-12-06",
+      "member": "amu",
+      "name": "北野あむ",
+      "url": "https://appare-official.jp/member/contents/1135300",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-05",
       "member": "suzu",
