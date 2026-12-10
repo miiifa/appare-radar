@@ -1,7 +1,7 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-09",
-  "windowStart": "2026-11-09",
+  "checked": "2026-12-10",
+  "windowStart": "2026-11-10",
   "events": [
     {
       "date": "2026-12-13",
@@ -54,14 +54,18 @@ window.APPARE_UPDATES = {
       "date": "2026-11-28",
       "title": "【お知らせ】Appare! × TACO BELL「Appare! やったれ！Burrito!」コラボ決定！",
       "url": "https://appare-official.jp/contents/1132790"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "[重要]システムメンテナンスのお知らせ",
-      "url": "https://appare-official.jp/contents/1131242"
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-10",
+      "member": "yume",
+      "name": "永堀ゆめ",
+      "url": "https://appare-official.jp/member/contents/1136386",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-08",
       "member": "ami",
@@ -328,15 +332,6 @@ window.APPARE_UPDATES = {
       "member": "ami",
       "name": "橋本あみ",
       "url": "https://appare-official.jp/member/contents/1126728",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-11-09",
-      "member": "rei",
-      "name": "朝比奈れい",
-      "url": "https://appare-official.jp/member/contents/1126406",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
