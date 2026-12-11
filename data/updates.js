@@ -1,17 +1,17 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-10",
-  "windowStart": "2026-11-10",
+  "checked": "2026-12-11",
+  "windowStart": "2026-11-11",
   "events": [
-    {
-      "date": "2026-12-13",
-      "title": "12/19(土)『＋横アリ』＠横浜ビブレ niigo広場",
-      "url": "https://appare-official.jp/contents/1134611"
-    },
     {
       "date": "2026-12-13",
       "title": "12/13(日)『＋横アリ』＠KABUKICHO TOWER STAGE",
       "url": "https://appare-official.jp/contents/1133917"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "12/19(土)『＋横アリ』＠横浜ビブレ niigo広場",
+      "url": "https://appare-official.jp/contents/1134611"
     },
     {
       "date": "2026-12-16",
@@ -57,6 +57,15 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-11",
+      "member": "mei",
+      "name": "藤宮めい",
+      "url": "https://appare-official.jp/member/contents/1137326",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-10",
       "member": "yume",
@@ -323,15 +332,6 @@ window.APPARE_UPDATES = {
       "member": "mei",
       "name": "藤宮めい",
       "url": "https://appare-official.jp/member/contents/1127385",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-11-10",
-      "member": "ami",
-      "name": "橋本あみ",
-      "url": "https://appare-official.jp/member/contents/1126728",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
