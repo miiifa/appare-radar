@@ -1,18 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-13",
-  "windowStart": "2026-11-13",
+  "checked": "2026-12-14",
+  "windowStart": "2026-11-14",
   "events": [
-    {
-      "date": "2026-12-13",
-      "title": "12/13(日)『＋横アリ』＠KABUKICHO TOWER STAGE",
-      "url": "https://appare-official.jp/contents/1133917"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "12/19(土)『＋横アリ』＠横浜ビブレ niigo広場",
-      "url": "https://appare-official.jp/contents/1134611"
-    },
     {
       "date": "2026-12-16",
       "title": "2026/12/16(水)『ちゅらまちゅり』出演決定！",
@@ -47,9 +37,24 @@ window.APPARE_UPDATES = {
       "date": "2026-12-29",
       "title": "【ライブ】12/29(火)『Appare!年末大感謝祭 無銭ライブ！ 2026』",
       "url": "https://appare-official.jp/contents/1129614"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "2027/1/3(日)『アイドル甲子園 in Spotify O-EAST』-DAY2- supported by My-th出演決定！",
+      "url": "https://appare-official.jp/contents/1134612"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "2027/1/3(日)『謹賀新年！アイドル初夢ライブ2027 supported by @ JAM/ダイキサウンド』出演決定！",
+      "url": "https://appare-official.jp/contents/1135607"
     }
   ],
   "announcements": [
+    {
+      "date": "2026-12-14",
+      "title": "年末年始休業のお知らせ",
+      "url": "https://appare-official.jp/contents/1136952"
+    },
     {
       "date": "2026-11-28",
       "title": "【お知らせ】Appare! × TACO BELL「Appare! やったれ！Burrito!」コラボ決定！",
@@ -57,6 +62,24 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-14",
+      "member": "risa",
+      "name": "坂本りさ",
+      "url": "https://appare-official.jp/member/contents/1138058",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
+    {
+      "date": "2026-12-13",
+      "member": "amu",
+      "name": "北野あむ",
+      "url": "https://appare-official.jp/member/contents/1138037",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-13",
       "member": "suzu",
