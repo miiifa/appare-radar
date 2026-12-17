@@ -1,13 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-16",
-  "windowStart": "2026-11-16",
+  "checked": "2026-12-17",
+  "windowStart": "2026-11-17",
   "events": [
-    {
-      "date": "2026-12-16",
-      "title": "2026/12/16(水)『ちゅらまちゅり』出演決定！",
-      "url": "https://appare-official.jp/contents/1107072"
-    },
     {
       "date": "2026-12-19",
       "title": "12/19(土)『＋横アリ』＠横浜ビブレ niigo広場",
@@ -42,6 +37,11 @@ window.APPARE_UPDATES = {
       "date": "2026-12-29",
       "title": "12/29(火)『Appare!年末大感謝祭 無銭ライブ！ 2026』",
       "url": "https://appare-official.jp/contents/1129614"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "2027/1/3(日)『アイドル甲子園 in Spotify O-EAST』-DAY2- supported by My-th出演決定！",
+      "url": "https://appare-official.jp/contents/1134612"
     },
     {
       "date": "2027-01-03",
@@ -328,15 +328,6 @@ window.APPARE_UPDATES = {
       "member": "ami",
       "name": "橋本あみ",
       "url": "https://appare-official.jp/member/contents/1128717",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-11-16",
-      "member": "rei",
-      "name": "朝比奈れい",
-      "url": "https://appare-official.jp/member/contents/1128251",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
