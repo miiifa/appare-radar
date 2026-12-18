@@ -88,8 +88,10 @@
     const requested = /^#member-([a-z]+)$/.exec(location.hash);
     renderMember(requested?.[1]);
     const eventList = document.getElementById('event-list');
-    const futureEvents = (updates.events || []).filter(event => event.date >= today).slice(0,5);
-    eventList.innerHTML = futureEvents.length ? futureEvents.map(event => `<li><time datetime="${escapeHtml(event.date)}">${dateLabel(event.date)}</time><a href="${safeUrl(event.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.title)} ↗</a></li>`).join('') : '<li>現在、近日の掲載予定はありません。公式の一覧を確認してください。</li>';
+    const futureEvents = (updates.events || []).filter(event => (event.endDate || event.date) >= today).slice(0,5);
+    const eventDateLabel = event => event.endDate && event.endDate !== event.date
+      ? dateLabel(event.date) + '〜' + dateLabel(event.endDate) : dateLabel(event.date);
+    eventList.innerHTML = futureEvents.length ? futureEvents.map(event => `<li><time datetime="${escapeHtml(event.date)}">${escapeHtml(eventDateLabel(event))}</time><a href="${safeUrl(event.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.title)} ↗</a></li>`).join('') : '<li>現在、近日の掲載予定はありません。公式の一覧を確認してください。</li>';
     const announcements = (updates.announcements || []).filter(withinWindow).slice(0,6);
     document.getElementById('announcement-list').innerHTML = announcements.length ? announcements.map(item => `<li><time datetime="${escapeHtml(item.date)}">${dateLabel(item.date)} 公開</time><a href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)} ↗</a></li>`).join('') : '<li>この30日の掲載情報はありません。公式のお知らせを確認してください。</li>';
   </script>
