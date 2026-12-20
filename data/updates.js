@@ -1,13 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-19",
-  "windowStart": "2026-11-19",
+  "checked": "2026-12-20",
+  "windowStart": "2026-11-20",
   "events": [
-    {
-      "date": "2026-12-19",
-      "title": "12/19(土)『＋横アリ』＠横浜ビブレ niigo広場",
-      "url": "https://appare-official.jp/contents/1134611"
-    },
     {
       "date": "2026-12-20",
       "title": "2026/12/20(日)『YORU-FES vol.12』出演決定！",
@@ -47,6 +42,11 @@ window.APPARE_UPDATES = {
       "date": "2027-01-03",
       "title": "2027/1/3(日)『謹賀新年！アイドル初夢ライブ2027 supported by @ JAM/ダイキサウンド』出演決定！",
       "url": "https://appare-official.jp/contents/1135607"
+    },
+    {
+      "date": "2027-01-06",
+      "title": "2027/1/6(水)『＆横アリ〜新春！お年玉ワンコインSP！〜』",
+      "url": "https://appare-official.jp/contents/1135316"
     }
   ],
   "announcements": [
@@ -62,6 +62,15 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-20",
+      "member": "suzu",
+      "name": "藍井すず",
+      "url": "https://appare-official.jp/member/contents/1139946",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-17",
       "member": "mei",
@@ -310,15 +319,6 @@ window.APPARE_UPDATES = {
       "member": "natsu",
       "name": "森川なつ",
       "url": "https://appare-official.jp/member/contents/1130164",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-11-19",
-      "member": "mei",
-      "name": "藤宮めい",
-      "url": "https://appare-official.jp/member/contents/1129382",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
