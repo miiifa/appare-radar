@@ -1,13 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-20",
-  "windowStart": "2026-11-20",
+  "checked": "2026-12-21",
+  "windowStart": "2026-11-21",
   "events": [
-    {
-      "date": "2026-12-20",
-      "title": "2026/12/20(日)『YORU-FES vol.12』出演決定！",
-      "url": "https://appare-official.jp/contents/1131880"
-    },
     {
       "date": "2026-12-24",
       "title": "2026/12/24(木)・25(金)『Appare! CHRISTMAS 2026』開催決定！",
@@ -47,6 +42,11 @@ window.APPARE_UPDATES = {
       "date": "2027-01-06",
       "title": "2027/1/6(水)『＆横アリ〜新春！お年玉ワンコインSP！〜』",
       "url": "https://appare-official.jp/contents/1135316"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "2027/1/9(土)『ニューイヤーだよ！六本木アイドルフェスティバル』出演決定！",
+      "url": "https://appare-official.jp/contents/1123508"
     }
   ],
   "announcements": [
@@ -62,6 +62,24 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-20",
+      "member": "amu",
+      "name": "北野あむ",
+      "url": "https://appare-official.jp/member/contents/1140121",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
+    {
+      "date": "2026-12-20",
+      "member": "natsu",
+      "name": "森川なつ",
+      "url": "https://appare-official.jp/member/contents/1140101",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-20",
       "member": "suzu",
