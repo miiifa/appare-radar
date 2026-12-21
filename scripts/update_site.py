@@ -17,6 +17,11 @@ OUTPUT = ROOT / "data" / "updates.js"
 SCHEDULE_URL = "https://appare-official.jp/contents/schedule"
 RADIO_URL = "https://fmftp.lekumo.biz/spice/appare/"
 INFORMATION_URL = "https://appare-official.jp/contents/information"
+# Verified against the official detail page; the schedule index only gives the first day.
+# Key by both path and start date so a changed schedule does not inherit stale dates.
+SCHEDULE_END_DATES = {
+    ("/contents/1128983", "2026-12-24"): "2026-12-25",  # Appare! CHRISTMAS 2026
+}
 BLOG_URL = "https://appare-official.jp/updates"
 NAMES = ("朝比奈れい", "永堀ゆめ", "藤宮めい", "七瀬れあ", "藍井すず", "橋本あみ", "北野あむ", "森川なつ", "坂本りさ")
 NAME_IDS = dict(zip(NAMES, ("rei", "yume", "mei", "rea", "suzu", "ami", "amu", "natsu", "risa")))
@@ -163,6 +168,24 @@ def fetch(url):
         return response.read().decode("utf-8")
 
 
+def upcoming_events(items, today):
+    events = []
+    seen = set()
+    for item in sorted(items, key=lambda item: item["date"]):
+        date, href = item["date"], item["href"]
+        end_date = SCHEDULE_END_DATES.get((href, date))
+        if (end_date or date) < today or href in seen:
+            continue
+        seen.add(href)
+        event = {"date": date, "title": item["title"], "url": urljoin(SCHEDULE_URL, href)}
+        if end_date:
+            event["endDate"] = end_date
+        events.append(event)
+        if len(events) == 9:
+            break
+    return events
+
+
 def main():
     today = datetime.now(ZoneInfo("Asia/Tokyo")).date().isoformat()
     cutoff = (datetime.now(ZoneInfo("Asia/Tokyo")).date() - timedelta(days=30)).isoformat()
@@ -188,17 +211,9 @@ def main():
                 break
         if not schedule.items or not information.items or not blog_items:
             raise ValueError(f"No items found: schedule={len(schedule.items)}, news={len(information.items)}, blog={len(blog_items)}, radio={len(radio.items)}")
-        events = []
-        seen = set()
-        for item in sorted(schedule.items, key=lambda item: item["date"]):
-            if item["date"] < today or item["href"] in seen:
-                continue
-            seen.add(item["href"])
-            events.append({"date": item["date"], "title": item["title"], "url": urljoin(SCHEDULE_URL, item["href"])})
-            if len(events) == 9:
-                break
+        events = upcoming_events(schedule.items, today)
         announcements = []
-        seen.clear()
+        seen = set()
         for item in sorted(information.items, key=lambda item: item["date"], reverse=True):
             if item["date"] < cutoff or item["date"] > today or item["href"] in seen:
                 continue
