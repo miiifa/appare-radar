@@ -1,13 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-24",
-  "windowStart": "2026-11-24",
+  "checked": "2026-12-25",
+  "windowStart": "2026-11-25",
   "events": [
-    {
-      "date": "2026-12-24",
-      "title": "2026/12/24(木)・25(金)『Appare! CHRISTMAS 2026』開催決定！",
-      "url": "https://appare-official.jp/contents/1128983"
-    },
     {
       "date": "2026-12-27",
       "title": "12/27(日)『VS横アリ 其の三』＠ステラボール",
@@ -47,6 +42,11 @@ window.APPARE_UPDATES = {
       "date": "2027-01-09",
       "title": "2027/1/9(土)『ニューイヤーだよ！六本木アイドルフェスティバル』出演決定！",
       "url": "https://appare-official.jp/contents/1123508"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "2027/1/10(日)『TOKYO GIRLS GIRLS』出演決定！",
+      "url": "https://appare-official.jp/contents/1132412"
     }
   ],
   "announcements": [
@@ -62,6 +62,15 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-25",
+      "member": "mei",
+      "name": "藤宮めい",
+      "url": "https://appare-official.jp/member/contents/1141920",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-22",
       "member": "ami",
