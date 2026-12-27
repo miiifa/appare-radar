@@ -1,7 +1,7 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-26",
-  "windowStart": "2026-11-26",
+  "checked": "2026-12-27",
+  "windowStart": "2026-11-27",
   "events": [
     {
       "date": "2026-12-27",
@@ -328,15 +328,6 @@ window.APPARE_UPDATES = {
       "member": "yume",
       "name": "永堀ゆめ",
       "url": "https://appare-official.jp/member/contents/1132732",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-11-26",
-      "member": "mei",
-      "name": "藤宮めい",
-      "url": "https://appare-official.jp/member/contents/1132401",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
