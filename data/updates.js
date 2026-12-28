@@ -1,13 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-27",
-  "windowStart": "2026-11-27",
+  "checked": "2026-12-28",
+  "windowStart": "2026-11-28",
   "events": [
-    {
-      "date": "2026-12-27",
-      "title": "12/27(日)『VS横アリ 其の三』＠ステラボール",
-      "url": "https://appare-official.jp/contents/1123937"
-    },
     {
       "date": "2026-12-28",
       "title": "2026/12/28(月)『SPARK 2026 年末SPECIAL』出演決定！",
@@ -47,6 +42,11 @@ window.APPARE_UPDATES = {
       "date": "2027-01-10",
       "title": "2027/1/10(日)『TOKYO GIRLS GIRLS』出演決定！",
       "url": "https://appare-official.jp/contents/1132412"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "2027/1/11(月祝)『HYPE IDOL！DX』出演決定！",
+      "url": "https://appare-official.jp/contents/1132013"
     }
   ],
   "announcements": [
@@ -62,6 +62,24 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-28",
+      "member": "amu",
+      "name": "北野あむ",
+      "url": "https://appare-official.jp/member/contents/1143205",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
+    {
+      "date": "2026-12-28",
+      "member": "natsu",
+      "name": "森川なつ",
+      "url": "https://appare-official.jp/member/contents/1143200",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-25",
       "member": "mei",
@@ -319,15 +337,6 @@ window.APPARE_UPDATES = {
       "member": "suzu",
       "name": "藍井すず",
       "url": "https://appare-official.jp/member/contents/1132916",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-11-27",
-      "member": "yume",
-      "name": "永堀ゆめ",
-      "url": "https://appare-official.jp/member/contents/1132732",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
