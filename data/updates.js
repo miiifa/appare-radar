@@ -1,13 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-28",
-  "windowStart": "2026-11-28",
+  "checked": "2026-12-29",
+  "windowStart": "2026-11-29",
   "events": [
-    {
-      "date": "2026-12-28",
-      "title": "2026/12/28(月)『SPARK 2026 年末SPECIAL』出演決定！",
-      "url": "https://appare-official.jp/contents/1123509"
-    },
     {
       "date": "2026-12-29",
       "title": "2026/12/29(火)『PLAYYTE Premium Party vol.2』",
@@ -47,6 +42,11 @@ window.APPARE_UPDATES = {
       "date": "2027-01-11",
       "title": "2027/1/11(月祝)『HYPE IDOL！DX』出演決定！",
       "url": "https://appare-official.jp/contents/1132013"
+    },
+    {
+      "date": "2027-01-17",
+      "title": "【ライブ】2027/1/17(日)『VS横アリ 其の四』＠1000CLUB",
+      "url": "https://appare-official.jp/contents/1132757"
     }
   ],
   "announcements": [
@@ -54,11 +54,6 @@ window.APPARE_UPDATES = {
       "date": "2026-12-14",
       "title": "年末年始休業のお知らせ",
       "url": "https://appare-official.jp/contents/1136952"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "【お知らせ】Appare! × TACO BELL「Appare! やったれ！Burrito!」コラボ決定！",
-      "url": "https://appare-official.jp/contents/1132790"
     }
   ],
   "stories": [
@@ -328,15 +323,6 @@ window.APPARE_UPDATES = {
       "member": "natsu",
       "name": "森川なつ",
       "url": "https://appare-official.jp/member/contents/1133074",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-11-28",
-      "member": "suzu",
-      "name": "藍井すず",
-      "url": "https://appare-official.jp/member/contents/1132916",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
