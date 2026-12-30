@@ -1,18 +1,8 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-29",
-  "windowStart": "2026-11-29",
+  "checked": "2026-12-30",
+  "windowStart": "2026-11-30",
   "events": [
-    {
-      "date": "2026-12-29",
-      "title": "2026/12/29(火)『PLAYYTE Premium Party vol.2』",
-      "url": "https://appare-official.jp/contents/1119227"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "12/29(火)『Appare!年末大感謝祭 無銭ライブ！ 2026』",
-      "url": "https://appare-official.jp/contents/1129614"
-    },
     {
       "date": "2027-01-03",
       "title": "2027/1/3(日)『アイドル甲子園 in Spotify O-EAST』-DAY2- supported by My-th出演決定！",
@@ -45,11 +35,26 @@ window.APPARE_UPDATES = {
     },
     {
       "date": "2027-01-17",
-      "title": "【ライブ】2027/1/17(日)『VS横アリ 其の四』＠1000CLUB",
+      "title": "2027/1/17(日)『VS横アリ 其の四』＠1000CLUB",
       "url": "https://appare-official.jp/contents/1132757"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "2027/1/19(火)『UTAGE FES Vol.6』出演決定！",
+      "url": "https://appare-official.jp/contents/1137771"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "2027/1/23(土)24(日)『TOKYO HYPE GIRLS!!』出演決定！",
+      "url": "https://appare-official.jp/contents/1137650"
     }
   ],
   "announcements": [
+    {
+      "date": "2026-12-29",
+      "title": "【お知らせ】2027年4月7日に4thシングルが発売決定！",
+      "url": "https://appare-official.jp/contents/1143624"
+    },
     {
       "date": "2026-12-14",
       "title": "年末年始休業のお知らせ",
@@ -305,24 +310,6 @@ window.APPARE_UPDATES = {
       "member": "rei",
       "name": "朝比奈れい",
       "url": "https://appare-official.jp/member/contents/1133385",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-11-29",
-      "member": "amu",
-      "name": "北野あむ",
-      "url": "https://appare-official.jp/member/contents/1133092",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-11-29",
-      "member": "natsu",
-      "name": "森川なつ",
-      "url": "https://appare-official.jp/member/contents/1133074",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
