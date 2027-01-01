@@ -1,7 +1,7 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2026-12-31",
-  "windowStart": "2026-12-01",
+  "checked": "2027-01-01",
+  "windowStart": "2026-12-02",
   "events": [
     {
       "date": "2027-01-03",
@@ -62,6 +62,42 @@ window.APPARE_UPDATES = {
     }
   ],
   "stories": [
+    {
+      "date": "2026-12-31",
+      "member": "rea",
+      "name": "七瀬れあ",
+      "url": "https://appare-official.jp/member/contents/1144446",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
+    {
+      "date": "2026-12-31",
+      "member": "mei",
+      "name": "藤宮めい",
+      "url": "https://appare-official.jp/member/contents/1144410",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
+    {
+      "date": "2026-12-31",
+      "member": "rei",
+      "name": "朝比奈れい",
+      "url": "https://appare-official.jp/member/contents/1144280",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
+    {
+      "date": "2026-12-31",
+      "member": "ami",
+      "name": "橋本あみ",
+      "url": "https://appare-official.jp/member/contents/1144275",
+      "type": "fc_blog",
+      "title": "FCブログを更新",
+      "restricted": true
+    },
     {
       "date": "2026-12-31",
       "member": "yume",
@@ -301,15 +337,6 @@ window.APPARE_UPDATES = {
       "member": "yume",
       "name": "永堀ゆめ",
       "url": "https://appare-official.jp/member/contents/1134590",
-      "type": "fc_blog",
-      "title": "FCブログを更新",
-      "restricted": true
-    },
-    {
-      "date": "2026-12-01",
-      "member": "ami",
-      "name": "橋本あみ",
-      "url": "https://appare-official.jp/member/contents/1133903",
       "type": "fc_blog",
       "title": "FCブログを更新",
       "restricted": true
