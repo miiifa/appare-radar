@@ -1,7 +1,7 @@
 // Generated from public official schedule, information, FC blog metadata and FM FUJI listings.
 window.APPARE_UPDATES = {
-  "checked": "2027-01-01",
-  "windowStart": "2026-12-02",
+  "checked": "2027-01-02",
+  "windowStart": "2026-12-03",
   "events": [
     {
       "date": "2027-01-03",
